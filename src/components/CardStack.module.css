@@ -1,0 +1,23 @@
+.stack {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  height: 420px;
+  margin-bottom: 15px;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 2rem;
+  color: var(--color-text-light);
+}
+
+@media (min-width: 768px) {
+  .stack {
+    max-width: 400px;
+    height: 500px;
+  }
+}

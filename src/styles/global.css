@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600&display=swap');
+
+:root {
+  --color-pink: #FFD1DC;
+  --color-purple: #E0BBE4;
+  --color-blue: #957DAD;
+  --color-mint: #D4F0F0;
+  --color-peach: #FFEFD5;
+  --color-lavender: #FEC8D8;
+  --color-card: #FFF9FB;
+  --color-text: #5D4E6D;
+  --color-text-light: #8B7B9B;
+  --color-like: #98D8AA;
+  --color-nope: #FF8FAB;
+  --font-body: 'Nunito', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --shadow-card: 0 10px 40px rgba(93, 78, 109, 0.15);
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(135deg, var(--color-pink) 0%, var(--color-lavender) 50%, var(--color-purple) 100%);
+  min-height: 100vh;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}

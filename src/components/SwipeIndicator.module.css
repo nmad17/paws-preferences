@@ -1,0 +1,26 @@
+.indicator {
+  position: absolute;
+  top: 20px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  pointer-events: none;
+  z-index: 20;
+  border: 3px solid white;
+  color: white;
+}
+
+.like {
+  right: 20px;
+  background: var(--color-like);
+  transform: rotate(15deg);
+}
+
+.nope {
+  left: 20px;
+  background: var(--color-nope);
+  transform: rotate(-15deg);
+}
